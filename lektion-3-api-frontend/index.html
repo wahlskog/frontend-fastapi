@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What is my ip</title>
+    <style>
+        body {
+            background-color: beige;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h3>My public IP is <span id="ip"></span></h3>
+
+    <script>
+        const apiUrl = "https://ahlskogw-rahti-project-git-ahlskogw-projektrahti.2.rahtiapp.fi/api/ip";
+        //const apiUrl = "http://127.0.0.1:8080/api/ip";
+        async function getIp() {
+            const res = await fetch(apiUrl);
+            const data = await res.json();
+
+            console.log(data);
+            document.getElementById("ip").textContent = data.ip;
+        }
+        getIp();
+    </script>
+</body>
+</html>
