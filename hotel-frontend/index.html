@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Hotell</title>
+</head>
+<body>
+    <h3>Boka rum</h3>
+
+    <ul id="room-list"></ul>
+
+    <hr>
+<h3>Gör en bokning</h3>
+<form id="booking-form">
+    <label>Gäst ID</label>
+    <input type="number" id="guest_id" placeholder="t.ex. 1" required>
+    
+    <label>Rum ID</label>
+    <input type="number" id="room_id" placeholder="t.ex. 1" required>
+    
+    <label>Från datum</label>
+    <input type="date" id="datefrom" required>
+    
+    <label>Till datum</label>
+    <input type="date" id="dateto" required>
+    
+    <label>Övrig information</label>
+    <input type="text" id="addinfo" placeholder="t.ex. allergier eller önskemål">
+    
+    <button type="submit">Bekräfta Bokning</button>
+
+    <p id="message"></p>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>

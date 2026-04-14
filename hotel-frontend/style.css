@@ -1,0 +1,92 @@
+body {
+    background-color: #f5f5dc; /* Beige */
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+h3 {
+    color: #4a4a4a;
+    border-bottom: 2px solid #d2b48c;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+/* Rumslistan */
+#room-list {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    max-width: 400px;
+}
+
+#room-list li {
+    background: #fff;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-left: 5px solid #d2b48c;
+}
+
+/* Formuläret */
+#booking-form {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#booking-form label {
+    font-weight: bold;
+    font-size: 0.9rem;
+    margin-bottom: -10px;
+    color: #666;
+}
+
+#booking-form input {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+#booking-form input:focus {
+    outline: none;
+    border-color: #d2b48c;
+    box-shadow: 0 0 5px rgba(210, 180, 140, 0.5);
+}
+
+#booking-form button {
+    background-color: #5d4037; /* Mörkbrun */
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-top: 10px;
+}
+
+#booking-form button:hover {
+    background-color: #8d6e63;
+}
+
+/* Meddelanden */
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
